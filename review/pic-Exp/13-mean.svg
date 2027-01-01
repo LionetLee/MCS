@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="569" viewBox="0 0 1120 569" role="img" aria-labelledby="title desc">
+<title id="title">一批只存一条，去掉一次最大值和一次最小值</title><desc id="desc">同一时间轴上看温度六点和酒精八点的采样。温度示例去掉 20 和 250，剩余四点均值 96，酒精示例去掉 20 和 250，剩余六点均值 160。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="567" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">13</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">一批只存一条，去掉一次最大值和一次最小值</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">示例输入均为十进制 ADC 码</text>
+<text x="208" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">0.0 s</text>
+<path d="M208 144 L208 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="325" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">0.5 s</text>
+<path d="M325 144 L325 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="442" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">1.0 s</text>
+<path d="M442 144 L442 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="559" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">1.5 s</text>
+<path d="M559 144 L559 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="676" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">2.0 s</text>
+<path d="M676 144 L676 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="793" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">2.5 s</text>
+<path d="M793 144 L793 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="910" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">3.0 s</text>
+<path d="M910 144 L910 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="1027" y="126" font-size="18" text-anchor="middle" fill="#36536d" font-weight="550">3.5 s</text>
+<path d="M1027 144 L1027 444" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="31" y="203" font-size="19" text-anchor="start" fill="#142c44" font-weight="650">体温 · 6 点</text>
+<text x="31" y="236" font-size="17" text-anchor="start" fill="#536a80" font-weight="500">2.5 s 取完</text>
+<path d="M178 199 L823 199" fill="none" stroke="#1e58af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="208" cy="199" r="35" fill="#fef0ea" stroke="#ba3e32" stroke-width="2.3"/>
+<text x="208" y="206" font-size="20" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">20</text>
+<path d="M181 224 L235 174" fill="none" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="325" cy="199" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="325" y="206" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">95</text>
+<circle cx="442" cy="199" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="442" y="206" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">96</text>
+<circle cx="559" cy="199" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="559" y="206" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">97</text>
+<circle cx="676" cy="199" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="676" y="206" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">96</text>
+<circle cx="793" cy="199" r="35" fill="#fef0ea" stroke="#ba3e32" stroke-width="2.3"/>
+<text x="793" y="206" font-size="20" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">250</text>
+<path d="M766 224 L820 174" fill="none" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208" y="278" font-size="19" text-anchor="start" fill="#36536d" font-weight="600">(654 − 20 − 250) ÷ 4 = 96  →  演示值 37</text>
+<text x="31" y="368" font-size="19" text-anchor="start" fill="#142c44" font-weight="650">酒精 · 8 点</text>
+<text x="31" y="401" font-size="17" text-anchor="start" fill="#536a80" font-weight="500">3.5 s 取完</text>
+<path d="M178 364 L1057 364" fill="none" stroke="#1e58af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="208" cy="364" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="208" y="371" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">160</text>
+<circle cx="325" cy="364" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="325" y="371" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">160</text>
+<circle cx="442" cy="364" r="35" fill="#fef0ea" stroke="#ba3e32" stroke-width="2.3"/>
+<text x="442" y="371" font-size="20" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">20</text>
+<path d="M415 389 L469 339" fill="none" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="559" cy="364" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="559" y="371" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">161</text>
+<circle cx="676" cy="364" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="676" y="371" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">159</text>
+<circle cx="793" cy="364" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="793" y="371" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">160</text>
+<circle cx="910" cy="364" r="35" fill="#fef0ea" stroke="#ba3e32" stroke-width="2.3"/>
+<text x="910" y="371" font-size="20" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">250</text>
+<path d="M883 389 L937 339" fill="none" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1027" cy="364" r="35" fill="#e4f6f2" stroke="#00776e" stroke-width="2.3"/>
+<text x="1027" y="371" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">160</text>
+<text x="208" y="443" font-size="19" text-anchor="start" fill="#36536d" font-weight="600">(1230 − 20 − 250) ÷ 6 = 160  →  演示值 62</text>
+<path d="M30 473 L1090 473" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="514" font-size="19" text-anchor="middle" fill="#142c44" font-weight="500">K1 通过消抖后立刻取第一点，之后每隔 0.5 s 取一点。间隔个数比样本数少 1。</text>
+<text x="560.0" y="546" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">示例比例为 ⌊100 × 均值 / 256⌋，仅供电位器联调。</text>
+</svg>

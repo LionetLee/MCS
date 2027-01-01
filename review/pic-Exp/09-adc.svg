@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="786" viewBox="0 0 1120 786" role="img" aria-labelledby="title desc">
+<title id="title">ADC0809 片选、启动和读数</title><desc id="desc">A15 直连 6116 的低有效片选。74LS02 组合 A15、写和读选通，产生正脉冲，推荐实物加上电平转换和数据缓冲。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="784" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">09</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">ADC0809 片选、启动和读数</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">仅访问 IN0，XDATA 地址 8000H</text>
+<text x="34" y="121" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">译码用 74LS02 的四个或非门</text>
+<rect x="34" y="154" width="143" height="64" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="105.5" y="181.0" font-size="19" text-anchor="middle" fill="#1e58af" font-weight="650">A15</text>
+<text x="105.5" y="207.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">P2.7 (28)</text>
+<rect x="249" y="154" width="180" height="64" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="339.0" y="181.0" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">门 1  反相</text>
+<text x="339.0" y="207.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">2、3 → 1</text>
+<path d="M177 186 L249 186" fill="none" stroke="#1e58af" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249 186 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="265" font-size="17" text-anchor="middle" fill="#1e58af" font-weight="500">到 6116 /CS (18)</text>
+<path d="M210 186 L210 236 L330 236" fill="none" stroke="#1e58af" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 236 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="186" r="4" fill="#1e58af" stroke="#1e58af" stroke-width="1"/>
+<rect x="575" y="130" width="183" height="66" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="666.5" y="158.0" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">门 2  启动</text>
+<text x="666.5" y="184.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">5、6 → 4</text>
+<rect x="575" y="243" width="183" height="66" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="666.5" y="271.0" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">门 3  读数</text>
+<text x="666.5" y="297.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">8、9 → 10</text>
+<path d="M429 186 L473 186 L473 177 L575 177" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M575 177 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M473 186 L473 264 L575 264" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M575 264 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="473" cy="186" r="4" fill="#925009" stroke="#925009" stroke-width="1"/>
+<text x="514" y="210" font-size="16" text-anchor="middle" fill="#925009" font-weight="500">/A15</text>
+<text x="506" y="121" font-size="17" text-anchor="middle" fill="#142c44" font-weight="600">/WR (16)</text>
+<path d="M506 131 L506 149 L575 149" fill="none" stroke="#36536d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M575 149 l-11.0 -5.0 l-0.0 10.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="475" y="293" font-size="17" text-anchor="end" fill="#142c44" font-weight="600">/RD (17)</text>
+<path d="M484 287 L575 287" fill="none" stroke="#36536d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M575 287 l-11.0 -5.0 l-0.0 10.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M758 164 L887 164" fill="none" stroke="#ba3e32" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M887 164 l-11.0 -5.0 l-0.0 10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="920" y="169" font-size="18" text-anchor="start" fill="#ba3e32" font-weight="600">启动脉冲 W</text>
+<path d="M758 276 L880 276" fill="none" stroke="#00776e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 276 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="819" y="260" font-size="17" text-anchor="middle" fill="#00776e" font-weight="500">读脉冲 R</text>
+<rect x="880" y="244" width="202" height="66" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="981.0" y="272.0" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">门 4  反相</text>
+<text x="981.0" y="298.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">11、12 → 13</text>
+<path d="M980 311 L980 353" fill="none" stroke="#00776e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M980 353 l5.0 -11.0 l-10.0 0.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="963" y="344" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">/R</text>
+<path d="M25 368 L1095 368" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="408" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">加缓冲的实物接法</text>
+<text x="1087" y="408" font-size="17" text-anchor="end" fill="#536a80" font-weight="500">虚拟电路的简化接法见正文，二者择一</text>
+<rect x="444" y="441" width="245" height="273" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.6"/>
+<text x="566" y="479" font-size="22" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">ADC0809</text>
+<text x="45" y="516" font-size="18" text-anchor="start" fill="#ba3e32" font-weight="600">W</text>
+<path d="M126 510 L197 510" fill="none" stroke="#ba3e32" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197 510 l-11.0 -5.0 l-0.0 10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="197" y="489" width="159" height="42" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.7"/>
+<text x="276.5" y="515.95" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">74HCT125</text>
+<path d="M356 510 L444 510" fill="none" stroke="#ba3e32" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M444 510 l-11.0 -5.0 l-0.0 10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="456" y="516" font-size="18" text-anchor="start" fill="#ba3e32" font-weight="600">ALE、START</text>
+<text x="45" y="581" font-size="18" text-anchor="start" fill="#925009" font-weight="600">÷4 时钟</text>
+<path d="M126 575 L197 575" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197 575 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="197" y="554" width="159" height="42" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.7"/>
+<text x="276.5" y="580.95" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">74HCT125</text>
+<path d="M356 575 L444 575" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M444 575 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="456" y="581" font-size="18" text-anchor="start" fill="#925009" font-weight="600">CLK (10)</text>
+<text x="38" y="635" font-size="18" text-anchor="start" fill="#1e58af" font-weight="600">经调理的模拟电压</text>
+<path d="M220 629 L444 629" fill="none" stroke="#1e58af" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M444 629 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="456" y="635" font-size="18" text-anchor="start" fill="#1e58af" font-weight="600" class="mono">IN0 (26)</text>
+<text x="40" y="693" font-size="17" text-anchor="start" fill="#536a80" font-weight="500">K1 触发，程序轮询</text>
+<text x="240" y="693" font-size="18" text-anchor="start" fill="#6753a7" font-weight="600">P1.4 (5)</text>
+<path d="M444 687 L339 687" fill="none" stroke="#6753a7" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M339 687 l11.0 5.0 l-0.0 -10.0 Z" fill="#6753a7" stroke="#6753a7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="456" y="693" font-size="18" text-anchor="start" fill="#6753a7" font-weight="600" class="mono">EOC (7)</text>
+<text x="676" y="570" font-size="17" text-anchor="end" fill="#00776e" font-weight="650" class="mono">D0…7</text>
+<text x="676" y="666" font-size="17" text-anchor="end" fill="#ba3e32" font-weight="650" class="mono">OE (9)</text>
+<path d="M689 660 L732 660" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="744" y="666" font-size="18" text-anchor="start" fill="#ba3e32" font-weight="650">+5 V</text>
+<path d="M689 563 L797 563" fill="none" stroke="#00776e" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M797 563 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="797" y="512" width="171" height="102" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="882.5" y="558.0" font-size="19" text-anchor="middle" fill="#00776e" font-weight="650">74HCT244</text>
+<text x="882.5" y="584.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">1、19 接 /R</text>
+<text x="880" y="453" font-size="17" text-anchor="middle" fill="#00776e" font-weight="650">/R</text>
+<path d="M880 468 L880 511" fill="none" stroke="#00776e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 511 l5.0 -11.0 l-10.0 0.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M968 563 L1055 563" fill="none" stroke="#00776e" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1055 563 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1069" y="569" font-size="18" text-anchor="start" fill="#00776e" font-weight="650">P0</text>
+<text x="945" y="664" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">仅在 ADC 读周期</text>
+<text x="945" y="692" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">驱动 P0 数据总线</text>
+<text x="560.0" y="757" font-size="18" text-anchor="middle" fill="#142c44" font-weight="500">W、R 只在 A15 = 1 且对应读写信号为低时有效。不要把常使能的 ADC 输出直接并到 P0。</text>
+</svg>

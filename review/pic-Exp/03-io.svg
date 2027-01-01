@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="708" viewBox="0 0 1120 708" role="img" aria-labelledby="title desc">
+<title id="title">P1 输出与独立按键</title><desc id="desc">LED 串电阻后灌电流点亮，P1.3 经 P 沟道 MOSFET 驱动无源蜂鸣器，四个常开按键各自把 P3 的一个输入接地。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="706" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">03</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">P1 输出与独立按键</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="283" y="118" font-size="21" text-anchor="middle" fill="#142c44" font-weight="700">三路低电平点亮</text>
+<text x="827" y="118" font-size="21" text-anchor="middle" fill="#142c44" font-weight="700">四路按键，按下读 0</text>
+<path d="M557 105 L557 421" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="46" y="193" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<path d="M94 187 L135 187" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 187 L141 187 L145.28571428571428 194 L153.85714285714286 180 L162.42857142857142 194 L171.0 180 L179.57142857142856 194 L188.14285714285714 180 L196.71428571428572 194 L201 187 L207 187" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="171" y="170" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">2.2 kΩ</text>
+<path d="M207 187 L279 187" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M279 172 v30 l28 -15 Z" fill="#00776e" stroke="#00776e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 171 L308 203" fill="none" stroke="#00776e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294 166 L311 149" fill="none" stroke="#00776e" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311 149 l-11.313708498984761 4.242640687119286 l7.0710678118654755 7.0710678118654755 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 166 L325 149" fill="none" stroke="#00776e" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 149 l-11.313708498984761 4.242640687119286 l7.0710678118654755 7.0710678118654755 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 187 L398 187" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="292" y="223" font-size="17" text-anchor="middle" fill="#00776e" font-weight="650">绿</text>
+<text x="411" y="193" font-size="19" text-anchor="start" fill="#00776e" font-weight="650" class="mono">P1.0  (1)</text>
+<text x="46" y="280" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<path d="M94 274 L135 274" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 274 L141 274 L145.28571428571428 281 L153.85714285714286 267 L162.42857142857142 281 L171.0 267 L179.57142857142856 281 L188.14285714285714 267 L196.71428571428572 281 L201 274 L207 274" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="171" y="257" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">2.2 kΩ</text>
+<path d="M207 274 L279 274" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M279 259 v30 l28 -15 Z" fill="#925009" stroke="#925009" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 258 L308 290" fill="none" stroke="#925009" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294 253 L311 236" fill="none" stroke="#925009" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311 236 l-11.313708498984761 4.242640687119286 l7.0710678118654755 7.0710678118654755 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 253 L325 236" fill="none" stroke="#925009" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 236 l-11.313708498984761 4.242640687119286 l7.0710678118654755 7.0710678118654755 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 274 L398 274" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="292" y="310" font-size="17" text-anchor="middle" fill="#925009" font-weight="650">黄</text>
+<text x="411" y="280" font-size="19" text-anchor="start" fill="#925009" font-weight="650" class="mono">P1.1  (2)</text>
+<text x="46" y="367" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<path d="M94 361 L135 361" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 361 L141 361 L145.28571428571428 368 L153.85714285714286 354 L162.42857142857142 368 L171.0 354 L179.57142857142856 368 L188.14285714285714 354 L196.71428571428572 368 L201 361 L207 361" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="171" y="344" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">2.2 kΩ</text>
+<path d="M207 361 L279 361" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M279 346 v30 l28 -15 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 345 L308 377" fill="none" stroke="#ba3e32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294 340 L311 323" fill="none" stroke="#ba3e32" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311 323 l-11.313708498984761 4.242640687119286 l7.0710678118654755 7.0710678118654755 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 340 L325 323" fill="none" stroke="#ba3e32" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 323 l-11.313708498984761 4.242640687119286 l7.0710678118654755 7.0710678118654755 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 361 L398 361" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="292" y="397" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="650">红</text>
+<text x="411" y="367" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="650" class="mono">P1.2  (3)</text>
+<text x="597" y="182" font-size="19" text-anchor="start" fill="#6753a7" font-weight="600" class="mono">P3.2 (12)</text>
+<path d="M718 175 L817 175" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="775" cy="175" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<circle cx="821" cy="175" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<circle cx="876" cy="175" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<path d="M825 173 L870 153" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="849" y="202" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="700" class="mono">K1</text>
+<path d="M880 175 L916 175" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M916 175 L916 185" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M902 185 L930 185" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M907 191 L925 191" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M912 197 L920 197" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 131 L775 137 L782 139.28571428571428 L768 143.85714285714286 L782 148.42857142857144 L768 153.0 L782 157.57142857142858 L768 162.14285714285714 L782 166.71428571428572 L775 169 L775 175" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 131 L785 131" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="754" y="142" font-size="15" text-anchor="end" fill="#ba3e32" font-weight="500">+5 V</text>
+<text x="597" y="247" font-size="19" text-anchor="start" fill="#6753a7" font-weight="600" class="mono">P3.3 (13)</text>
+<path d="M718 240 L817 240" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="775" cy="240" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<circle cx="821" cy="240" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<circle cx="876" cy="240" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<path d="M825 238 L870 218" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="849" y="267" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="700" class="mono">K2</text>
+<path d="M880 240 L916 240" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M916 240 L916 250" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M902 250 L930 250" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M907 256 L925 256" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M912 262 L920 262" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 196 L775 202 L782 204.28571428571428 L768 208.85714285714286 L782 213.42857142857144 L768 218.0 L782 222.57142857142858 L768 227.14285714285714 L782 231.71428571428572 L775 234 L775 240" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 196 L785 196" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="754" y="207" font-size="15" text-anchor="end" fill="#ba3e32" font-weight="500">+5 V</text>
+<text x="597" y="312" font-size="19" text-anchor="start" fill="#6753a7" font-weight="600" class="mono">P3.4 (14)</text>
+<path d="M718 305 L817 305" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="775" cy="305" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<circle cx="821" cy="305" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<circle cx="876" cy="305" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<path d="M825 303 L870 283" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="849" y="332" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="700" class="mono">K3</text>
+<path d="M880 305 L916 305" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M916 305 L916 315" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M902 315 L930 315" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M907 321 L925 321" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M912 327 L920 327" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 261 L775 267 L782 269.2857142857143 L768 273.85714285714283 L782 278.42857142857144 L768 283.0 L782 287.57142857142856 L768 292.14285714285717 L782 296.7142857142857 L775 299 L775 305" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 261 L785 261" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="754" y="272" font-size="15" text-anchor="end" fill="#ba3e32" font-weight="500">+5 V</text>
+<text x="597" y="377" font-size="19" text-anchor="start" fill="#6753a7" font-weight="600" class="mono">P3.5 (15)</text>
+<path d="M718 370 L817 370" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="775" cy="370" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<circle cx="821" cy="370" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<circle cx="876" cy="370" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<path d="M825 368 L870 348" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="849" y="397" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="700" class="mono">K4</text>
+<path d="M880 370 L916 370" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M916 370 L916 380" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M902 380 L930 380" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M907 386 L925 386" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M912 392 L920 392" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 326 L775 332 L782 334.2857142857143 L768 338.85714285714283 L782 343.42857142857144 L768 348.0 L782 352.57142857142856 L768 357.14285714285717 L782 361.7142857142857 L775 364 L775 370" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 326 L785 326" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="754" y="337" font-size="15" text-anchor="end" fill="#ba3e32" font-weight="500">+5 V</text>
+<text x="1015" y="215" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">上拉可选</text>
+<text x="1015" y="244" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">每路 10 kΩ</text>
+<text x="1015" y="309" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">程序先写 1</text>
+<text x="1015" y="338" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">再读引脚</text>
+<path d="M25 443 L1095 443" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39" y="482" font-size="21" text-anchor="start" fill="#142c44" font-weight="700">无源蜂鸣器驱动</text>
+<text x="40" y="582" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="600" class="mono">P1.3 (4)</text>
+<path d="M145 576 L177 576" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 576 L183 576 L186.71428571428572 583 L194.14285714285714 569 L201.57142857142858 583 L209.0 569 L216.42857142857144 583 L223.85714285714286 569 L231.28571428571428 583 L235 576 L241 576" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208" y="553" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">1 kΩ</text>
+<path d="M241 576 L352 576" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="279" cy="576" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<path d="M279 498 L279 504 L286 508.7142857142857 L272 518.1428571428571 L286 527.5714285714286 L272 537.0 L286 546.4285714285714 L272 555.8571428571429 L286 565.2857142857142 L279 570 L279 576" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="523" font-size="16" text-anchor="end" fill="#536a80" font-weight="500">47 kΩ</text>
+<path d="M279 498 L431 498" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M431 498 L431 486" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M419 486 L443 486" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="431" y="477" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="650">+5 V</text>
+<circle cx="431" cy="498" r="4" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<rect x="353" y="527" width="155" height="94" rx="10" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.6"/>
+<text x="430" y="578" font-size="19" text-anchor="middle" fill="#ba3e32" font-weight="650">P-MOS</text>
+<text x="372" y="583" font-size="17" text-anchor="middle" fill="#142c44" font-weight="500">G</text>
+<text x="431" y="548" font-size="17" text-anchor="middle" fill="#142c44" font-weight="500">S</text>
+<text x="431" y="614" font-size="17" text-anchor="middle" fill="#142c44" font-weight="500">D</text>
+<path d="M431 498 L431 526" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M431 621 V651 H536 V518 H630 V544" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="566" y="544" width="128" height="79" rx="8" fill="#f3f7fb" stroke="#36536d" stroke-width="1.6"/>
+<text x="630" y="577" font-size="18" text-anchor="middle" fill="#142c44" font-weight="500">无源</text>
+<text x="630" y="601" font-size="18" text-anchor="middle" fill="#142c44" font-weight="500">电磁式</text>
+<text x="586" y="568" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="500">+</text>
+<path d="M630 623 L630 651" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630 518 L747 518" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630" cy="518" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<path d="M630 651 L630 661" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M616 661 L644 661" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M621 667 L639 667" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M626 673 L634 673" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630 651 H747 V596 M747 518 V565" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630" cy="651" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<path d="M732 596 H762 L747 566 Z" fill="#00776e" stroke="#00776e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M731 565 L763 565" fill="none" stroke="#00776e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="780" y="652" font-size="17" text-anchor="middle" fill="#00776e" font-weight="500">A</text>
+<text x="780" y="523" font-size="17" text-anchor="middle" fill="#00776e" font-weight="500">K</text>
+<text x="939" y="508" font-size="18" text-anchor="middle" fill="#142c44" font-weight="650">电感负载并联续流管</text>
+<text x="939" y="547" font-size="18" text-anchor="middle" fill="#36536d" font-weight="500">阳极 A 接地</text>
+<text x="939" y="579" font-size="18" text-anchor="middle" fill="#36536d" font-weight="500">阴极 K 接漏极 D</text>
+<text x="939" y="629" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="500">P1.3 = 1 时关闭</text>
+</svg>

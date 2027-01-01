@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="800" viewBox="0 0 1120 800" role="img" aria-labelledby="title desc">
+<title id="title">实验 7 的主程序与两个定时中断</title><desc id="desc">主循环消费 2.5 ms 计时事件。T0 产生声音，T1 累积待处理节拍。批量采样只存结果，连续采样逐点写入 RAM。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="798" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">12</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">实验 7 的主程序与两个定时中断</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1089" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="550">12 MHz，12T，计时器均用方式 2</text>
+<rect x="64" y="110" width="301" height="66" rx="10" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.7"/>
+<text x="214.5" y="138.0" font-size="20" text-anchor="middle" fill="#ba3e32" font-weight="650">T0 溢出中断</text>
+<text x="214.5" y="164.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">按分频次数翻转 P1.3，RETI</text>
+<rect x="64" y="220" width="301" height="66" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="214.5" y="248.0" font-size="20" text-anchor="middle" fill="#1e58af" font-weight="650">T1 每 250 µs 溢出</text>
+<text x="214.5" y="274.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">每 10 次令 PENDX 加一，RETI</text>
+<rect x="411" y="110" width="335" height="66" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.7"/>
+<text x="578.5" y="138.0" font-size="20" text-anchor="middle" fill="#36536d" font-weight="650">复位与初始化</text>
+<text x="578.5" y="164.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">端口、栈、串口、计时和阈值</text>
+<path d="M579 200 L745 253 L579 306 L413 253 Z" fill="#eaf2ff" stroke="#1e58af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 176 L579 191" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 191 L579 202" fill="none" stroke="#36536d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 202 l5.0 -11.0 l-10.0 0.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="579" y="260" font-size="20" text-anchor="middle" fill="#1e58af" font-weight="650">PENDX 非零？</text>
+<path d="M746 253 L820 253 L820 191 L579 191" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="191" r="3" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<path d="M757 191 L720 191" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M720 191 l11.0 5.0 l-0.0 -10.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="842" y="228" font-size="17" text-anchor="start" fill="#36536d" font-weight="500">否，继续等</text>
+<path d="M365 253 L413 253" fill="none" stroke="#1e58af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="600" y="326" font-size="17" text-anchor="start" fill="#1e58af" font-weight="500">是，取走一拍</text>
+<path d="M579 306 L579 348" fill="none" stroke="#1e58af" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 348 l5.0 -11.0 l-10.0 0.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="387" y="348" width="385" height="70" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.7"/>
+<text x="579.5" y="378.0" font-size="20" text-anchor="middle" fill="#36536d" font-weight="650">处理闪烁和按键</text>
+<text x="579.5" y="404.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">决定启停、编辑、翻页与采样倒计时</text>
+<path d="M579 418 L579 451" fill="none" stroke="#36536d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 451 l5.0 -11.0 l-10.0 0.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 451 L753 502 L579 553 L405 502 Z" fill="#fff4df" stroke="#925009" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="579" y="508" font-size="18" text-anchor="middle" fill="#925009" font-weight="650">已启动且采样到期？</text>
+<path d="M753 502 L1000 502 L1000 191 L820 191" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M820 191 l11.0 5.0 l-0.0 -10.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="843" y="489" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">否</text>
+<text x="600" y="574" font-size="17" text-anchor="start" fill="#925009" font-weight="500">是，调用 GETADC</text>
+<path d="M579 553 L579 593" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 593 l5.0 -11.0 l-10.0 0.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="399" y="593" width="360" height="60" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="579.0" y="629.65" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">检查 EOC，读取 ADC 原码</text>
+<path d="M399 623 L233 623 L233 687" fill="none" stroke="#00776e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233 687 l5.0 -11.0 l-10.0 0.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M759 623 L877 623 L877 687" fill="none" stroke="#1e58af" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M877 687 l5.0 -11.0 l-10.0 0.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="233" y="610" font-size="18" text-anchor="middle" fill="#00776e" font-weight="600">体温或酒精</text>
+<text x="879" y="610" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="600">呼吸或脉搏</text>
+<rect x="40" y="687" width="394" height="80" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="237.0" y="722.0" font-size="19" text-anchor="middle" fill="#00776e" font-weight="650">累计并更新极值</text>
+<text x="237.0" y="748.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">满 6 / 8 点才换算、存一条、显示与判警</text>
+<rect x="682" y="687" width="394" height="80" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="879.0" y="722.0" font-size="19" text-anchor="middle" fill="#1e58af" font-weight="650">每点写入再读回，跟踪周期</text>
+<text x="879.0" y="748.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">每 48 / 120 点发布一次数值并判警</text>
+<rect x="459" y="696" width="198" height="61" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.7"/>
+<text x="558.0" y="732.8" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650">返回等待节拍</text>
+<path d="M435 726 L457 726" fill="none" stroke="#00776e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M457 726 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M682 726 L659 726" fill="none" stroke="#1e58af" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M659 726 l11.0 5.0 l-0.0 -10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="41" y="378" width="273" height="83" rx="10" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.7"/>
+<text x="177.5" y="414.5" font-size="19" text-anchor="middle" fill="#ba3e32" font-weight="650">转换超时</text>
+<text x="177.5" y="441.5" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">停止采样，显示 EE</text>
+<path d="M454 593 L454 567 L114 567 L114 462" fill="none" stroke="#ba3e32" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 462 l-5.0 11.0 l10.0 0.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="133" y="538" font-size="17" text-anchor="start" fill="#ba3e32" font-weight="500">任一等待超时</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="625" viewBox="0 0 1120 625" role="img" aria-labelledby="title desc">
+<title id="title">从电平到按键事件</title><desc id="desc">按下和释放分别消抖。连续八个 2.5 毫秒间隔稳定才改变状态，单次按下只产生一次事件。不同课题在此基础上实现长按或组合键。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="623" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">08</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">从电平到按键事件</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="550">以 K1 为例，原始引脚低有效</text>
+<path d="M339 139 L339 344" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="339" y="119" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">最后一次抖动</text>
+<path d="M499 139 L499 344" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="499" y="119" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">确认按下</text>
+<path d="M810 139 L810 344" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="810" y="119" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">释放后稳定</text>
+<path d="M970 139 L970 344" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="970" y="119" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">确认释放</text>
+<text x="35" y="179" font-size="19" text-anchor="start" fill="#142c44" font-weight="600">P3.2 引脚</text>
+<text x="35" y="257" font-size="19" text-anchor="start" fill="#142c44" font-weight="600">稳定按下位</text>
+<text x="35" y="333" font-size="19" text-anchor="start" fill="#142c44" font-weight="600">按下事件</text>
+<path d="M190 147 H245 V185 H275 V147 H292 V185 H310 V147 H339 V185 H759 V147 H776 V185 H810 V147 H1075" fill="none" stroke="#6753a7" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 260 H499 V219 H970 V260 H1075" fill="none" stroke="#00776e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 339 H499 V298 H519 V339 H1075" fill="none" stroke="#1e58af" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 204 L497 204" fill="none" stroke="#536a80" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M497 204 l-11.0 -5.0 l-0.0 10.0 Z" fill="#536a80" stroke="#536a80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341 204 l11.0 5.0 l-0.0 -10.0 Z" fill="#536a80" stroke="#536a80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="418" y="230" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">20 ms</text>
+<path d="M811 284 L968 284" fill="none" stroke="#536a80" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M968 284 l-11.0 -5.0 l-0.0 10.0 Z" fill="#536a80" stroke="#536a80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M811 284 l11.0 5.0 l-0.0 -10.0 Z" fill="#536a80" stroke="#536a80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="890" y="310" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">20 ms</text>
+<text x="539" y="308" font-size="17" text-anchor="start" fill="#1e58af" font-weight="500">仅 1 个节拍</text>
+<text x="557" y="374" font-size="18" text-anchor="middle" fill="#536a80" font-weight="500">每 2.5 ms 读一次 P3，任一候选位变化都重新计时。</text>
+<path d="M25 399 L1095 399" fill="none" stroke="#b4c8d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="463" font-size="19" text-anchor="start" fill="#142c44" font-weight="650">长按 K1</text>
+<rect x="162" y="424" width="210" height="62" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="267.0" y="461.3" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="650">确认按下</text>
+<path d="M375 455 L396 455" fill="none" stroke="#1e58af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M396 455 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="399" y="424" width="210" height="62" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="504.0" y="461.3" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="650">保持 6 × 200 拍</text>
+<path d="M612 455 L633 455" fill="none" stroke="#1e58af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M633 455 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="636" y="424" width="210" height="62" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="741.0" y="461.3" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="650">切换一次</text>
+<path d="M849 455 L870 455" fill="none" stroke="#1e58af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M870 455 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="873" y="424" width="210" height="62" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="978.0" y="461.3" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="650">松开才重新计数</text>
+<text x="32" y="556" font-size="19" text-anchor="start" fill="#142c44" font-weight="650">组合设置</text>
+<rect x="162" y="517" width="210" height="62" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="267.0" y="554.3" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">K2 + K3 / K4</text>
+<path d="M375 548 L396 548" fill="none" stroke="#00776e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M396 548 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="399" y="517" width="210" height="62" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="504.0" y="554.3" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">显示上限 / 下限</text>
+<path d="M612 548 L633 548" fill="none" stroke="#00776e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M633 548 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="636" y="517" width="210" height="62" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="741.0" y="554.3" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">先全部松开</text>
+<path d="M849 548 L870 548" fill="none" stroke="#00776e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M870 548 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="873" y="517" width="210" height="62" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="978.0" y="554.3" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">加减后 K2 确认</text>
+</svg>

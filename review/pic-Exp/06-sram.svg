@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="725" viewBox="0 0 1120 725" role="img" aria-labelledby="title desc">
+<title id="title">一组 P0 线怎样先送地址、再传数据</title><desc id="desc">P0 总线并接 74LS373 的 D 端和 6116 的双向数据口。Q 端提供低八位地址，P2 直接给高地址及片选。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="723" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">06</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">一组 P0 线怎样先送地址、再传数据</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">示例写周期  MOVX @DPTR,A</text>
+<rect x="30" y="115" width="218" height="352" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.6"/>
+<rect x="402" y="225" width="268" height="129" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.6"/>
+<rect x="826" y="115" width="260" height="352" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.6"/>
+<text x="139" y="154" font-size="22" text-anchor="middle" fill="#142c44" font-weight="700" class="mono">AT89S52</text>
+<text x="956" y="154" font-size="21" text-anchor="middle" fill="#00776e" font-weight="700" class="mono">6116 / 2K × 8</text>
+<text x="535" y="261" font-size="20" text-anchor="middle" fill="#1e58af" font-weight="700" class="mono">74LS373</text>
+<text x="227" y="204" font-size="18" text-anchor="end" fill="#00776e" font-weight="650" class="mono">P0 / AD0…7</text>
+<text x="846" y="204" font-size="18" text-anchor="start" fill="#00776e" font-weight="650" class="mono">I/O0…7</text>
+<path d="M248 198 L826 198" fill="none" stroke="#00776e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 198 l-11.0 -5.0 l-0.0 10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 198 l11.0 5.0 l-0.0 -10.0 Z" fill="#00776e" stroke="#00776e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="533" y="182" font-size="17" text-anchor="middle" fill="#00776e" font-weight="500">读写数据时双向传输</text>
+<text x="227" y="315" font-size="18" text-anchor="end" fill="#1e58af" font-weight="650" class="mono">ALE (30)</text>
+<text x="846" y="298" font-size="18" text-anchor="start" fill="#1e58af" font-weight="650" class="mono">A0…A7</text>
+<circle cx="308" cy="198" r="5" fill="#00776e" stroke="#00776e" stroke-width="1"/>
+<path d="M308 198 L308 281 L402 281" fill="none" stroke="#1e58af" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 281 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414" y="287" font-size="18" text-anchor="start" fill="#1e58af" font-weight="600" class="mono">1D…8D</text>
+<text x="657" y="298" font-size="18" text-anchor="end" fill="#1e58af" font-weight="600" class="mono">1Q…8Q</text>
+<path d="M670 292 L826 292" fill="none" stroke="#1e58af" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 292 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 309 L402 309" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 309 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414" y="315" font-size="17" text-anchor="start" fill="#925009" font-weight="600" class="mono">LE (11)</text>
+<text x="591" y="343" font-size="18" text-anchor="middle" fill="#36536d" font-weight="500">/OE (1) 接地</text>
+<text x="227" y="359" font-size="18" text-anchor="end" fill="#1e58af" font-weight="650" class="mono">P2.0…2.2</text>
+<text x="846" y="359" font-size="18" text-anchor="start" fill="#1e58af" font-weight="650" class="mono">A8…A10</text>
+<path d="M248 353 L358 353 L358 368 L726 368 L726 353 L826 353" fill="none" stroke="#1e58af" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 353 l-11.0 -5.0 l-0.0 10.0 Z" fill="#1e58af" stroke="#1e58af" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="227" y="392" font-size="18" text-anchor="end" fill="#925009" font-weight="650" class="mono">P2.7 / A15</text>
+<text x="846" y="392" font-size="18" text-anchor="start" fill="#925009" font-weight="650" class="mono">/CS (18)</text>
+<path d="M248 386 L826 386" fill="none" stroke="#925009" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 386 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="227" y="423" font-size="18" text-anchor="end" fill="#925009" font-weight="650" class="mono">P3.7 /RD</text>
+<text x="846" y="423" font-size="18" text-anchor="start" fill="#925009" font-weight="650" class="mono">/OE (20)</text>
+<path d="M248 417 L826 417" fill="none" stroke="#925009" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 417 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="227" y="454" font-size="18" text-anchor="end" fill="#925009" font-weight="650" class="mono">P3.6 /WR</text>
+<text x="846" y="454" font-size="18" text-anchor="start" fill="#925009" font-weight="650" class="mono">/WE (21)</text>
+<path d="M248 448 L826 448" fill="none" stroke="#925009" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 448 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 495 L1095 495" fill="none" stroke="#b4c8d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="33" y="527" width="313" height="90" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="189.5" y="567.0" font-size="20" text-anchor="middle" fill="#1e58af" font-weight="650">① 地址阶段</text>
+<text x="189.5" y="594.0" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">DPTR = 013AH，P0 发 3AH</text>
+<rect x="404" y="527" width="313" height="90" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="560.5" y="567.0" font-size="20" text-anchor="middle" fill="#925009" font-weight="650">② ALE 下降沿</text>
+<text x="560.5" y="594.0" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">Q 保持 3AH，P2 高字节为 01H</text>
+<rect x="775" y="527" width="313" height="90" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="931.5" y="567.0" font-size="20" text-anchor="middle" fill="#00776e" font-weight="650">③ 数据阶段</text>
+<text x="931.5" y="594.0" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">P0 改发 55H，/WR 拉低再释放</text>
+<path d="M355 572 L394 572" fill="none" stroke="#36536d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394 572 l-11.0 -5.0 l-0.0 10.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M726 572 L765 572" fill="none" stroke="#36536d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 572 l-11.0 -5.0 l-0.0 10.0 Z" fill="#36536d" stroke="#36536d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="663" font-size="19" text-anchor="middle" fill="#142c44" font-weight="500">访问结束，6116 的 013AH 单元保存 55H。读周期改用 /RD，数据从 6116 返回 P0。</text>
+<text x="560.0" y="695" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">图中粗线表示多位总线，实际每一位都要单独接线。</text>
+</svg>

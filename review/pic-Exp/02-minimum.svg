@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="682" viewBox="0 0 1120 682" role="img" aria-labelledby="title desc">
+<title id="title">最小系统与 ISP 下载</title><desc id="desc">5 V 供电，晶体跨接 XTAL1 与 XTAL2，复位端用上电 RC 和手动复位按键，ISP 按信号名同名对接。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="680" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">02</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">最小系统与 ISP 下载</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="401" y="128" width="318" height="430" rx="14" fill="#f3f7fb" stroke="#142c44" stroke-width="2"/>
+<text x="560" y="168" font-size="24" text-anchor="middle" fill="#142c44" font-weight="700" class="mono">AT89S52</text>
+<text x="421" y="211" font-size="19" text-anchor="start" fill="#142c44" font-weight="600" class="mono">40   VCC</text>
+<text x="421" y="261" font-size="19" text-anchor="start" fill="#142c44" font-weight="600" class="mono">31   /EA</text>
+<text x="421" y="335" font-size="19" text-anchor="start" fill="#142c44" font-weight="600" class="mono">9    RST</text>
+<text x="421" y="396" font-size="19" text-anchor="start" fill="#142c44" font-weight="600" class="mono">19   XTAL1</text>
+<text x="421" y="471" font-size="19" text-anchor="start" fill="#142c44" font-weight="600" class="mono">18   XTAL2</text>
+<text x="421" y="529" font-size="19" text-anchor="start" fill="#142c44" font-weight="600" class="mono">20   GND</text>
+<path d="M330 161 L330 149" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 149 L342 149" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="140" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="650">+5 V</text>
+<path d="M330 161 V255 H401 M330 205 H401" fill="none" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="205" r="4" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<path d="M280 205 L330 205" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="205" r="4" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<path d="M280 205 V214 M265 214 H295 M265 223 H295 M280 223 V237" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 237 L280 247" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266 247 L294 247" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271 253 L289 253" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276 259 L284 259" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="248" y="224" font-size="17" text-anchor="end" fill="#536a80" font-weight="500">100 nF</text>
+<path d="M91 155 L91 143" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79 143 L103 143" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="91" y="134" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="650">+5 V</text>
+<path d="M91 155 V210 H152 V250 M91 210 H42 V250" fill="none" stroke="#ba3e32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="91" cy="210" r="4" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<path d="M28 250 H56 M28 260 H56 M42 260 V329 H401" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61" y="247" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="700">+</text>
+<text x="74" y="282" font-size="17" text-anchor="start" fill="#36536d" font-weight="500">10 µF</text>
+<circle cx="152" cy="250" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<circle cx="152" cy="290" r="4" fill="#ffffff" stroke="#36536d" stroke-width="2"/>
+<path d="M152 286 L172 257" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M152 294 V329" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="189" y="276" font-size="17" text-anchor="start" fill="#536a80" font-weight="500">手动复位</text>
+<circle cx="152" cy="329" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<path d="M152 329 L152 335 L159 338.42857142857144 L145 345.2857142857143 L159 352.14285714285717 L145 359.0 L159 365.8571428571429 L145 372.7142857142857 L159 379.57142857142856 L152 383 L152 389" fill="none" stroke="#36536d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M152 389 L152 399" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138 399 L166 399" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143 405 L161 405" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 411 L156 411" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="127" y="371" font-size="17" text-anchor="end" fill="#36536d" font-weight="500">10 kΩ</text>
+<circle cx="266" cy="329" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<text x="266" y="317" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="500">RST</text>
+<path d="M401 390 H268 V414 M268 442 V465 H401 M249 414 H287 M249 442 H287" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="239" y="419" width="58" height="18" rx="1" fill="#ffffff" stroke="#36536d" stroke-width="2.4"/>
+<text x="316" y="434" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">12 MHz</text>
+<circle cx="268" cy="390" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<circle cx="268" cy="465" r="4" fill="#36536d" stroke="#36536d" stroke-width="1"/>
+<path d="M268 390 H214 M214 375 V405 M205 375 V405 M205 390 H194 V401" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194 401 L194 411" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 411 L208 411" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 417 L203 417" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 423 L198 423" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268 465 H214 M214 450 V480 M205 450 V480 M205 465 H194 V476" fill="none" stroke="#36536d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194 476 L194 486" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 486 L208 486" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 492 L203 492" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 498 L198 498" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="214" y="367" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">C1</text>
+<text x="225" y="501" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">C2</text>
+<path d="M401 523 L363 523" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M363 523 L363 533" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349 533 L377 533" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M354 539 L372 539" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359 545 L367 545" fill="none" stroke="#36536d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="798" y="123" width="288" height="62" rx="10" fill="#f2edff" stroke="#6753a7" stroke-width="1.7"/>
+<text x="942.0" y="149.0" font-size="19" text-anchor="middle" fill="#6753a7" font-weight="650">USB-ISP 下载器</text>
+<text x="942.0" y="175.0" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">按排线标识查实物</text>
+<text x="697" y="225" font-size="18" text-anchor="end" fill="#142c44" font-weight="600" class="mono">P1.5  6</text>
+<path d="M873 219 L719 219" fill="none" stroke="#6753a7" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M719 219 l11.0 5.0 l-0.0 -10.0 Z" fill="#6753a7" stroke="#6753a7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="225" font-size="19" text-anchor="start" fill="#6753a7" font-weight="650" class="mono">MOSI</text>
+<text x="697" y="279" font-size="18" text-anchor="end" fill="#142c44" font-weight="600" class="mono">P1.6  7</text>
+<path d="M719 273 L873 273" fill="none" stroke="#6753a7" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M873 273 l-11.0 -5.0 l-0.0 10.0 Z" fill="#6753a7" stroke="#6753a7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="279" font-size="19" text-anchor="start" fill="#6753a7" font-weight="650" class="mono">MISO</text>
+<text x="697" y="333" font-size="18" text-anchor="end" fill="#142c44" font-weight="600" class="mono">P1.7  8</text>
+<path d="M873 327 L719 327" fill="none" stroke="#6753a7" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M719 327 l11.0 5.0 l-0.0 -10.0 Z" fill="#6753a7" stroke="#6753a7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="333" font-size="19" text-anchor="start" fill="#6753a7" font-weight="650" class="mono">SCK</text>
+<text x="697" y="387" font-size="18" text-anchor="end" fill="#142c44" font-weight="600" class="mono">RST  9</text>
+<path d="M873 381 L719 381" fill="none" stroke="#6753a7" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M719 381 l11.0 5.0 l-0.0 -10.0 Z" fill="#6753a7" stroke="#6753a7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="387" font-size="19" text-anchor="start" fill="#6753a7" font-weight="650" class="mono">RST</text>
+<text x="697" y="441" font-size="18" text-anchor="end" fill="#142c44" font-weight="600" class="mono">GND 20</text>
+<path d="M719 435 L873 435" fill="none" stroke="#36536d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="441" font-size="19" text-anchor="start" fill="#36536d" font-weight="650" class="mono">GND</text>
+<text x="697" y="495" font-size="18" text-anchor="end" fill="#142c44" font-weight="600" class="mono">VCC 40</text>
+<path d="M719 489 L873 489" fill="none" stroke="#ba3e32" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="892" y="495" font-size="19" text-anchor="start" fill="#ba3e32" font-weight="650" class="mono">VCC / VTG</text>
+<text x="930" y="546" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="500">VCC 是否供电取决于下载器</text>
+<text x="560.0" y="603" font-size="18" text-anchor="middle" fill="#36536d" font-weight="500">C1、C2 分别接地，按晶体负载电容选值。RST 为同一网络，下载器与复位电路共用。</text>
+<text x="560.0" y="641" font-size="18" text-anchor="middle" fill="#00776e" font-weight="500">已有最小系统底座时，先核对板载电路，避免重复接晶体、复位电容或两路供电。</text>
+</svg>

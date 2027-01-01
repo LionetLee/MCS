@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="758" viewBox="0 0 1120 758" role="img" aria-labelledby="title desc">
+<title id="title">分频与 ADC0809 单次转换时序</title><desc id="desc">时钟由两级 D 触发器四分频，或用独立时钟。启动脉冲上升沿锁存通道，下降沿启动转换，先看到 EOC 转低，再等回高后读取。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="756" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">10</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">分频与 ADC0809 单次转换时序</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1088" y="50" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">下方时序仅示意先后</text>
+<rect x="29" y="133" width="176" height="84" rx="10" fill="#f3f7fb" stroke="#36536d" stroke-width="1.7"/>
+<text x="117.0" y="170.0" font-size="21" text-anchor="middle" fill="#36536d" font-weight="650">单片机 ALE</text>
+<text x="117.0" y="197.0" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">约 2 MHz</text>
+<rect x="300" y="131" width="195" height="88" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="397.5" y="170.0" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">74LS74 · 1</text>
+<text x="397.5" y="197.0" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">CLK 3 → Q 5</text>
+<text x="398" y="251" font-size="17" text-anchor="middle" fill="#925009" font-weight="600" class="mono">/Q 6 → D 2</text>
+<rect x="585" y="131" width="195" height="88" rx="10" fill="#fff4df" stroke="#925009" stroke-width="1.7"/>
+<text x="682.5" y="170.0" font-size="19" text-anchor="middle" fill="#925009" font-weight="650">74LS74 · 2</text>
+<text x="682.5" y="197.0" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">CLK 11 → Q 9</text>
+<text x="683" y="251" font-size="17" text-anchor="middle" fill="#925009" font-weight="600" class="mono">/Q 8 → D 12</text>
+<path d="M205 175 L300 175" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300 175 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M495 175 L585 175" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M585 175 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M780 175 L883 175" fill="none" stroke="#925009" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M883 175 l-11.0 -5.0 l-0.0 10.0 Z" fill="#925009" stroke="#925009" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="538" y="158" font-size="18" text-anchor="middle" fill="#925009" font-weight="600">÷2</text>
+<text x="829" y="158" font-size="18" text-anchor="middle" fill="#925009" font-weight="600">÷2</text>
+<rect x="883" y="132" width="206" height="85" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="986.0" y="169.5" font-size="20" text-anchor="middle" fill="#1e58af" font-weight="650">经缓冲送 CLK</text>
+<text x="986.0" y="196.5" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">约 500 kHz</text>
+<text x="560.0" y="295" font-size="18" text-anchor="middle" fill="#536a80" font-weight="500">MOVX 会使单片机 ALE 少一个脉冲。需要均匀时钟时，改用独立的 500～640 kHz 时钟。</text>
+<path d="M25 321 L1095 321" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268 372 L268 661" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="268" y="363" font-size="18" text-anchor="middle" fill="#142c44" font-weight="600">锁存通道</text>
+<path d="M420 372 L420 661" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="420" y="363" font-size="18" text-anchor="middle" fill="#142c44" font-weight="600">开始转换</text>
+<path d="M775 372 L775 661" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="775" y="363" font-size="18" text-anchor="middle" fill="#142c44" font-weight="600">转换完成</text>
+<path d="M965 372 L965 661" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="965" y="363" font-size="18" text-anchor="middle" fill="#142c44" font-weight="600">读数据</text>
+<text x="36" y="412" font-size="18" text-anchor="start" fill="#925009" font-weight="650" class="mono">/WR</text>
+<text x="36" y="485" font-size="18" text-anchor="start" fill="#ba3e32" font-weight="650" class="mono">ALE + START</text>
+<text x="36" y="560" font-size="18" text-anchor="start" fill="#6753a7" font-weight="650" class="mono">EOC</text>
+<text x="36" y="634" font-size="18" text-anchor="start" fill="#00776e" font-weight="650" class="mono">/RD</text>
+<path d="M187 389 H268 V426 H420 V389 H1079" fill="none" stroke="#925009" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187 497 H268 V460 H420 V497 H1079" fill="none" stroke="#ba3e32" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187 535 H386 V574 H775 V535 H1079" fill="none" stroke="#6753a7" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="573" y="557" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="600">先见低，确认本次忙</text>
+<text x="900" y="562" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="600">再见高，结果可读</text>
+<path d="M187 610 H916 V649 H1008 V610 H1079" fill="none" stroke="#00776e" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="299" y="692" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="600" class="mono">MOVX @DPTR,A</text>
+<text x="953" y="692" font-size="18" text-anchor="middle" fill="#00776e" font-weight="600" class="mono">MOVX A,@DPTR</text>
+<text x="560.0" y="731" font-size="18" text-anchor="middle" fill="#36536d" font-weight="500">EOC 的下降沿可能滞后于 START 上升沿，图中位置仅为一例。两段等待都应有超时出口。</text>
+</svg>

@@ -1,0 +1,388 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1298" viewBox="0 0 1120 1298" role="img" aria-labelledby="title desc">
+<title id="title">插板速查   ·   6116、ADC0809 与缓冲器</title><desc id="desc">直插芯片顶视，按带缓冲器的接法。373、125、244、02 和 74 均代表正文中的同名芯片。ADC 的八位数据仅通过 HCT244 连到 P0。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="1296" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">16</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">插板速查   ·   6116、ADC0809 与缓冲器</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">缺口朝上 · 图 09 加缓冲接法</text>
+<path d="M560 99 L560 1273" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 746 L1096 746" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280" y="114" font-size="23" text-anchor="middle" fill="#142c44" font-weight="700" class="mono">6116</text>
+<text x="280" y="144" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">2 K × 8 · A0～A7 从 373 的 Q 输出取得</text>
+<rect x="192" y="164" width="176" height="492" rx="12" fill="#142c44" stroke="#142c44" stroke-width="1.6"/>
+<path d="M262 163 a18 14 0 0 0 36 0" fill="#ffffff" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="208" cy="178" r="4" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<path d="M280 194 L280 634" fill="none" stroke="#36536d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="154" y="191" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="210" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">1</text>
+<text x="206" y="210" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A7</text>
+<text x="144" y="210" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 19</text>
+<rect x="154" y="229" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="248" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">2</text>
+<text x="206" y="248" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A6</text>
+<text x="144" y="248" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 16</text>
+<rect x="154" y="267" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="286" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">3</text>
+<text x="206" y="286" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A5</text>
+<text x="144" y="286" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 15</text>
+<rect x="154" y="305" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="324" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">4</text>
+<text x="206" y="324" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A4</text>
+<text x="144" y="324" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 12</text>
+<rect x="154" y="343" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="362" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">5</text>
+<text x="206" y="362" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A3</text>
+<text x="144" y="362" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 9</text>
+<rect x="154" y="381" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="400" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">6</text>
+<text x="206" y="400" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A2</text>
+<text x="144" y="400" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 6</text>
+<rect x="154" y="419" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="438" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">7</text>
+<text x="206" y="438" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A1</text>
+<text x="144" y="438" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 5</text>
+<rect x="154" y="457" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="476" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">8</text>
+<text x="206" y="476" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">A0</text>
+<text x="144" y="476" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">373 的 2</text>
+<rect x="154" y="495" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="514" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">9</text>
+<text x="206" y="514" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">I/O0</text>
+<text x="144" y="514" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">P0.0</text>
+<rect x="154" y="533" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="552" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">10</text>
+<text x="206" y="552" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">I/O1</text>
+<text x="144" y="552" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">P0.1</text>
+<rect x="154" y="571" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="173" y="590" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">11</text>
+<text x="206" y="590" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">I/O2</text>
+<text x="144" y="590" font-size="17" text-anchor="end" fill="#00776e" font-weight="600">P0.2</text>
+<rect x="154" y="609" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="173" y="628" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">12</text>
+<text x="206" y="628" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">GND</text>
+<text x="144" y="628" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="368" y="609" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="628" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">13</text>
+<text x="354" y="628" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">I/O3</text>
+<text x="416" y="628" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P0.3</text>
+<rect x="368" y="571" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="590" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">14</text>
+<text x="354" y="590" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">I/O4</text>
+<text x="416" y="590" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P0.4</text>
+<rect x="368" y="533" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="552" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">15</text>
+<text x="354" y="552" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">I/O5</text>
+<text x="416" y="552" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P0.5</text>
+<rect x="368" y="495" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="514" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">16</text>
+<text x="354" y="514" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">I/O6</text>
+<text x="416" y="514" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P0.6</text>
+<rect x="368" y="457" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="476" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">17</text>
+<text x="354" y="476" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">I/O7</text>
+<text x="416" y="476" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P0.7</text>
+<rect x="368" y="419" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="438" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">18</text>
+<text x="354" y="438" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">/CS</text>
+<text x="416" y="438" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P2.7</text>
+<rect x="368" y="381" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="400" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">19</text>
+<text x="354" y="400" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">A10</text>
+<text x="416" y="400" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P2.2</text>
+<rect x="368" y="343" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="362" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">20</text>
+<text x="354" y="362" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">/OE</text>
+<text x="416" y="362" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P3.7 /RD</text>
+<rect x="368" y="305" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="324" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">21</text>
+<text x="354" y="324" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">/WE</text>
+<text x="416" y="324" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P3.6 /WR</text>
+<rect x="368" y="267" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="286" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">22</text>
+<text x="354" y="286" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">A9</text>
+<text x="416" y="286" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P2.1</text>
+<rect x="368" y="229" width="38" height="26" rx="4" fill="#e4f6f2" stroke="#00776e" stroke-width="1.4"/>
+<text x="387" y="248" font-size="16" text-anchor="middle" fill="#00776e" font-weight="650" class="mono">23</text>
+<text x="354" y="248" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">A8</text>
+<text x="416" y="248" font-size="17" text-anchor="start" fill="#00776e" font-weight="600">P2.0</text>
+<rect x="368" y="191" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="387" y="210" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">24</text>
+<text x="354" y="210" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">VCC</text>
+<text x="416" y="210" font-size="17" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<text x="280" y="687" font-size="17" text-anchor="middle" fill="#00776e" font-weight="550">I/O 是双向数据脚，与 373 的 D 端共用 P0。</text>
+<text x="280" y="714" font-size="17" text-anchor="middle" fill="#36536d" font-weight="550">18 脚为低才选中 RAM，本例 20、21 脚分时拉低。</text>
+<text x="840" y="114" font-size="23" text-anchor="middle" fill="#142c44" font-weight="700" class="mono">ADC0809</text>
+<text x="840" y="144" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">固定 IN0 · D0 最低位，D7 最高位</text>
+<rect x="752" y="164" width="176" height="490" rx="12" fill="#142c44" stroke="#142c44" stroke-width="1.6"/>
+<path d="M822 163 a18 14 0 0 0 36 0" fill="#ffffff" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="768" cy="178" r="4" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<path d="M840 194 L840 632" fill="none" stroke="#36536d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="714" y="191" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="210" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">1</text>
+<text x="766" y="210" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">IN3</text>
+<text x="704" y="210" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="714" y="223" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="242" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">2</text>
+<text x="766" y="242" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">IN4</text>
+<text x="704" y="242" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="714" y="255" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="274" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">3</text>
+<text x="766" y="274" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">IN5</text>
+<text x="704" y="274" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="714" y="287" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="306" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">4</text>
+<text x="766" y="306" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">IN6</text>
+<text x="704" y="306" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="714" y="319" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="338" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">5</text>
+<text x="766" y="338" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">IN7</text>
+<text x="704" y="338" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="714" y="351" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="733" y="370" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">6</text>
+<text x="766" y="370" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">START</text>
+<text x="704" y="370" font-size="17" text-anchor="end" fill="#1e58af" font-weight="600">125 的 3</text>
+<rect x="714" y="383" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="733" y="402" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">7</text>
+<text x="766" y="402" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">EOC</text>
+<text x="704" y="402" font-size="17" text-anchor="end" fill="#1e58af" font-weight="600">P1.4</text>
+<rect x="714" y="415" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="733" y="434" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">8</text>
+<text x="766" y="434" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">D3</text>
+<text x="704" y="434" font-size="17" text-anchor="end" fill="#1e58af" font-weight="600">244 的 8</text>
+<rect x="714" y="447" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="733" y="466" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">9</text>
+<text x="766" y="466" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">OE</text>
+<text x="704" y="466" font-size="17" text-anchor="end" fill="#ba3e32" font-weight="600">+5 V</text>
+<rect x="714" y="479" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="733" y="498" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">10</text>
+<text x="766" y="498" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">CLK</text>
+<text x="704" y="498" font-size="17" text-anchor="end" fill="#1e58af" font-weight="600">125 的 6</text>
+<rect x="714" y="511" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="733" y="530" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">11</text>
+<text x="766" y="530" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">VCC</text>
+<text x="704" y="530" font-size="17" text-anchor="end" fill="#ba3e32" font-weight="600">+5 V</text>
+<rect x="714" y="543" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="733" y="562" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">12</text>
+<text x="766" y="562" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">VREF+</text>
+<text x="704" y="562" font-size="17" text-anchor="end" fill="#ba3e32" font-weight="600">+5 V</text>
+<rect x="714" y="575" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="594" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">13</text>
+<text x="766" y="594" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">GND</text>
+<text x="704" y="594" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="714" y="607" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="733" y="626" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">14</text>
+<text x="766" y="626" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">D1</text>
+<text x="704" y="626" font-size="17" text-anchor="end" fill="#1e58af" font-weight="600">244 的 4</text>
+<rect x="928" y="607" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="626" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">15</text>
+<text x="914" y="626" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">D2</text>
+<text x="976" y="626" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">244 的 6</text>
+<rect x="928" y="575" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="947" y="594" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">16</text>
+<text x="914" y="594" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">VREF−</text>
+<text x="976" y="594" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="928" y="543" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="562" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">17</text>
+<text x="914" y="562" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">D0</text>
+<text x="976" y="562" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">244 的 2</text>
+<rect x="928" y="511" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="530" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">18</text>
+<text x="914" y="530" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">D4</text>
+<text x="976" y="530" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">244 的 11</text>
+<rect x="928" y="479" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="498" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">19</text>
+<text x="914" y="498" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">D5</text>
+<text x="976" y="498" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">244 的 13</text>
+<rect x="928" y="447" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="466" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">20</text>
+<text x="914" y="466" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">D6</text>
+<text x="976" y="466" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">244 的 15</text>
+<rect x="928" y="415" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="434" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">21</text>
+<text x="914" y="434" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">D7</text>
+<text x="976" y="434" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">244 的 17</text>
+<rect x="928" y="383" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="402" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">22</text>
+<text x="914" y="402" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">ALE</text>
+<text x="976" y="402" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">125 的 3</text>
+<rect x="928" y="351" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="947" y="370" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">23</text>
+<text x="914" y="370" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">ADD C</text>
+<text x="976" y="370" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="928" y="319" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="947" y="338" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">24</text>
+<text x="914" y="338" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">ADD B</text>
+<text x="976" y="338" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="928" y="287" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="947" y="306" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">25</text>
+<text x="914" y="306" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">ADD A</text>
+<text x="976" y="306" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="928" y="255" width="38" height="26" rx="4" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.4"/>
+<text x="947" y="274" font-size="16" text-anchor="middle" fill="#1e58af" font-weight="650" class="mono">26</text>
+<text x="914" y="274" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">IN0</text>
+<text x="976" y="274" font-size="17" text-anchor="start" fill="#1e58af" font-weight="600">模拟输入</text>
+<rect x="928" y="223" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="947" y="242" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">27</text>
+<text x="914" y="242" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">IN1</text>
+<text x="976" y="242" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="928" y="191" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="947" y="210" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">28</text>
+<text x="914" y="210" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">IN2</text>
+<text x="976" y="210" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<text x="840" y="685" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="550">只有数据经 244 隔离时才将 9 脚接高。</text>
+<text x="840" y="712" font-size="17" text-anchor="middle" fill="#36536d" font-weight="550">图中未用模拟通道接地。换通道时先断开该接地线。</text>
+<text x="280" y="789" font-size="23" text-anchor="middle" fill="#142c44" font-weight="700" class="mono">74HCT125</text>
+<text x="280" y="819" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">两路常使能 · W 和分频时钟的电平转换</text>
+<rect x="192" y="839" width="176" height="314" rx="12" fill="#142c44" stroke="#142c44" stroke-width="1.6"/>
+<path d="M262 838 a18 14 0 0 0 36 0" fill="#ffffff" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="208" cy="853" r="4" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<path d="M280 869 L280 1131" fill="none" stroke="#36536d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="154" y="866" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="173" y="885" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">1</text>
+<text x="206" y="885" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">/1OE</text>
+<text x="144" y="885" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="154" y="906" width="38" height="26" rx="4" fill="#fff4df" stroke="#925009" stroke-width="1.4"/>
+<text x="173" y="925" font-size="16" text-anchor="middle" fill="#925009" font-weight="650" class="mono">2</text>
+<text x="206" y="925" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">1A</text>
+<text x="144" y="925" font-size="17" text-anchor="end" fill="#925009" font-weight="600">02 的 4</text>
+<rect x="154" y="946" width="38" height="26" rx="4" fill="#fff4df" stroke="#925009" stroke-width="1.4"/>
+<text x="173" y="965" font-size="16" text-anchor="middle" fill="#925009" font-weight="650" class="mono">3</text>
+<text x="206" y="965" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">1Y</text>
+<text x="144" y="965" font-size="17" text-anchor="end" fill="#925009" font-weight="600">ADC 6、22</text>
+<rect x="154" y="986" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="173" y="1005" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">4</text>
+<text x="206" y="1005" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">/2OE</text>
+<text x="144" y="1005" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="154" y="1026" width="38" height="26" rx="4" fill="#fff4df" stroke="#925009" stroke-width="1.4"/>
+<text x="173" y="1045" font-size="16" text-anchor="middle" fill="#925009" font-weight="650" class="mono">5</text>
+<text x="206" y="1045" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">2A</text>
+<text x="144" y="1045" font-size="17" text-anchor="end" fill="#925009" font-weight="600">74 的 9</text>
+<rect x="154" y="1066" width="38" height="26" rx="4" fill="#fff4df" stroke="#925009" stroke-width="1.4"/>
+<text x="173" y="1085" font-size="16" text-anchor="middle" fill="#925009" font-weight="650" class="mono">6</text>
+<text x="206" y="1085" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">2Y</text>
+<text x="144" y="1085" font-size="17" text-anchor="end" fill="#925009" font-weight="600">ADC 10</text>
+<rect x="154" y="1106" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="173" y="1125" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">7</text>
+<text x="206" y="1125" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">GND</text>
+<text x="144" y="1125" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="368" y="1106" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="387" y="1125" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">8</text>
+<text x="354" y="1125" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">3Y</text>
+<text x="416" y="1125" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">空置</text>
+<rect x="368" y="1066" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="387" y="1085" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">9</text>
+<text x="354" y="1085" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">3A</text>
+<text x="416" y="1085" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="368" y="1026" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="387" y="1045" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">10</text>
+<text x="354" y="1045" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">/3OE</text>
+<text x="416" y="1045" font-size="17" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<rect x="368" y="986" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="387" y="1005" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">11</text>
+<text x="354" y="1005" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">4Y</text>
+<text x="416" y="1005" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">空置</text>
+<rect x="368" y="946" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="387" y="965" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">12</text>
+<text x="354" y="965" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">4A</text>
+<text x="416" y="965" font-size="17" text-anchor="start" fill="#36536d" font-weight="600">GND</text>
+<rect x="368" y="906" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="387" y="925" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">13</text>
+<text x="354" y="925" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">/4OE</text>
+<text x="416" y="925" font-size="17" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<rect x="368" y="866" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="387" y="885" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">14</text>
+<text x="354" y="885" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">VCC</text>
+<text x="416" y="885" font-size="17" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<text x="280" y="1184" font-size="17" text-anchor="middle" fill="#925009" font-weight="550">02 的 4 即 74LS02 第 4 脚，74 指 74LS74A。</text>
+<text x="280" y="1211" font-size="17" text-anchor="middle" fill="#36536d" font-weight="550">未用通道关闭使能，输入接地，输出不接。</text>
+<text x="840" y="789" font-size="23" text-anchor="middle" fill="#142c44" font-weight="700" class="mono">74HCT244</text>
+<text x="840" y="819" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">两组低有效输出使能都接 /R</text>
+<rect x="752" y="839" width="176" height="362" rx="12" fill="#142c44" stroke="#142c44" stroke-width="1.6"/>
+<path d="M822 838 a18 14 0 0 0 36 0" fill="#ffffff" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="768" cy="853" r="4" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<path d="M840 869 L840 1179" fill="none" stroke="#36536d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="714" y="866" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="885" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">1</text>
+<text x="766" y="885" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">/1OE</text>
+<text x="704" y="885" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">02 的 13</text>
+<rect x="714" y="898" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="917" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">2</text>
+<text x="766" y="917" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">1A1</text>
+<text x="704" y="917" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">ADC 17</text>
+<rect x="714" y="930" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="949" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">3</text>
+<text x="766" y="949" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">2Y4</text>
+<text x="704" y="949" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">P0.7</text>
+<rect x="714" y="962" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="981" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">4</text>
+<text x="766" y="981" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">1A2</text>
+<text x="704" y="981" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">ADC 14</text>
+<rect x="714" y="994" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="1013" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">5</text>
+<text x="766" y="1013" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">2Y3</text>
+<text x="704" y="1013" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">P0.6</text>
+<rect x="714" y="1026" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="1045" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">6</text>
+<text x="766" y="1045" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">1A3</text>
+<text x="704" y="1045" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">ADC 15</text>
+<rect x="714" y="1058" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="1077" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">7</text>
+<text x="766" y="1077" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">2Y2</text>
+<text x="704" y="1077" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">P0.5</text>
+<rect x="714" y="1090" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="1109" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">8</text>
+<text x="766" y="1109" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">1A4</text>
+<text x="704" y="1109" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">ADC 8</text>
+<rect x="714" y="1122" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="733" y="1141" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">9</text>
+<text x="766" y="1141" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">2Y1</text>
+<text x="704" y="1141" font-size="17" text-anchor="end" fill="#6753a7" font-weight="600">P0.4</text>
+<rect x="714" y="1154" width="38" height="26" rx="4" fill="#f3f7fb" stroke="#36536d" stroke-width="1.4"/>
+<text x="733" y="1173" font-size="16" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">10</text>
+<text x="766" y="1173" font-size="16" text-anchor="start" fill="#ffffff" font-weight="600" class="mono">GND</text>
+<text x="704" y="1173" font-size="17" text-anchor="end" fill="#36536d" font-weight="600">GND</text>
+<rect x="928" y="1154" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="1173" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">11</text>
+<text x="914" y="1173" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">2A1</text>
+<text x="976" y="1173" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">ADC 18</text>
+<rect x="928" y="1122" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="1141" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">12</text>
+<text x="914" y="1141" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">1Y4</text>
+<text x="976" y="1141" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">P0.3</text>
+<rect x="928" y="1090" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="1109" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">13</text>
+<text x="914" y="1109" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">2A2</text>
+<text x="976" y="1109" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">ADC 19</text>
+<rect x="928" y="1058" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="1077" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">14</text>
+<text x="914" y="1077" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">1Y3</text>
+<text x="976" y="1077" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">P0.2</text>
+<rect x="928" y="1026" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="1045" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">15</text>
+<text x="914" y="1045" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">2A3</text>
+<text x="976" y="1045" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">ADC 20</text>
+<rect x="928" y="994" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="1013" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">16</text>
+<text x="914" y="1013" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">1Y2</text>
+<text x="976" y="1013" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">P0.1</text>
+<rect x="928" y="962" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="981" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">17</text>
+<text x="914" y="981" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">2A4</text>
+<text x="976" y="981" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">ADC 21</text>
+<rect x="928" y="930" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="949" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">18</text>
+<text x="914" y="949" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">1Y1</text>
+<text x="976" y="949" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">P0.0</text>
+<rect x="928" y="898" width="38" height="26" rx="4" fill="#f2edff" stroke="#6753a7" stroke-width="1.4"/>
+<text x="947" y="917" font-size="16" text-anchor="middle" fill="#6753a7" font-weight="650" class="mono">19</text>
+<text x="914" y="917" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">/2OE</text>
+<text x="976" y="917" font-size="17" text-anchor="start" fill="#6753a7" font-weight="600">02 的 13</text>
+<rect x="928" y="866" width="38" height="26" rx="4" fill="#fef0ea" stroke="#ba3e32" stroke-width="1.4"/>
+<text x="947" y="885" font-size="16" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">20</text>
+<text x="914" y="885" font-size="16" text-anchor="end" fill="#ffffff" font-weight="600" class="mono">VCC</text>
+<text x="976" y="885" font-size="17" text-anchor="start" fill="#ba3e32" font-weight="600">+5 V</text>
+<text x="840" y="1232" font-size="17" text-anchor="middle" fill="#6753a7" font-weight="550">A 为输入，Y 为输出。仅 ADC 读周期输出有效。</text>
+<text x="840" y="1259" font-size="17" text-anchor="middle" fill="#36536d" font-weight="550">例如 D0 从 ADC 17 脚到本片 2 脚，由 18 脚到 P0.0。</text>
+</svg>

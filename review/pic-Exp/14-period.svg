@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="681" viewBox="0 0 1120 681" role="img" aria-labelledby="title desc">
+<title id="title">按上穿间隔算频率，按固定节拍更新显示</title><desc id="desc">呼吸波形每秒十六点，第 33、97 点上穿。第 3 秒能求强度，第 6 秒还在等待下一次上穿，第 9 秒更新 15 次每分。脉搏每秒四十点，间隔三十二点即每分七十五次。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="679" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">14</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">按上穿间隔算频率，按固定节拍更新显示</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1089" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">方波测试，横轴为采样时间</text>
+<text x="34" y="121" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">呼吸 16 Hz</text>
+<text x="1080" y="121" font-size="17" text-anchor="end" fill="#536a80" font-weight="500">波形在 78 与 178 之间切换</text>
+<path d="M173 167 L173 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="173" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">0 s</text>
+<path d="M270 167 L270 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="270" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">1 s</text>
+<path d="M367 167 L367 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="367" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">2 s</text>
+<path d="M464 167 L464 368" fill="none" stroke="#1e58af" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="464" y="395" font-size="17" text-anchor="middle" fill="#1e58af" font-weight="500">3 s</text>
+<path d="M561 167 L561 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="561" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">4 s</text>
+<path d="M658 167 L658 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="658" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">5 s</text>
+<path d="M755 167 L755 368" fill="none" stroke="#1e58af" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="755" y="395" font-size="17" text-anchor="middle" fill="#1e58af" font-weight="500">6 s</text>
+<path d="M852 167 L852 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="852" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">7 s</text>
+<path d="M949 167 L949 368" fill="none" stroke="#b4c8d9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="949" y="395" font-size="17" text-anchor="middle" fill="#536a80" font-weight="500">8 s</text>
+<path d="M1046 167 L1046 368" fill="none" stroke="#1e58af" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="1046" y="395" font-size="17" text-anchor="middle" fill="#1e58af" font-weight="500">9 s</text>
+<text x="131" y="226" font-size="17" text-anchor="end" fill="#36536d" font-weight="600" class="mono">178</text>
+<text x="131" y="259" font-size="17" text-anchor="end" fill="#925009" font-weight="600" class="mono">148</text>
+<path d="M173 253 L1064 253" fill="none" stroke="#925009" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="131" y="286" font-size="17" text-anchor="end" fill="#536a80" font-weight="600" class="mono">128</text>
+<path d="M173 280 L1064 280" fill="none" stroke="#536a80" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="131" y="313" font-size="17" text-anchor="end" fill="#00776e" font-weight="600" class="mono">108</text>
+<path d="M173 307 L1064 307" fill="none" stroke="#00776e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="131" y="346" font-size="17" text-anchor="end" fill="#36536d" font-weight="600" class="mono">78</text>
+<text x="38" y="259" font-size="16" text-anchor="start" fill="#925009" font-weight="500">上阈</text>
+<text x="38" y="313" font-size="16" text-anchor="start" fill="#00776e" font-weight="500">下阈</text>
+<path d="M179.06 340 L373.06 340 L373.06 220 L567.06 220 L567.06 340 L761.06 340 L761.06 220 L955.06 220 L955.06 340 L1046.0 340" fill="none" stroke="#142c44" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="373.06" cy="220" r="6" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<text x="373.06" y="200" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="650">第 33 点</text>
+<circle cx="761.06" cy="220" r="6" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<text x="761.06" y="200" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="650">第 97 点</text>
+<path d="M373.06 161 L761.06 161" fill="none" stroke="#ba3e32" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M761.06 161 l-11.0 -5.0 l-0.0 10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M373.06 161 l11.0 5.0 l-0.0 -10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="567.06" y="149" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="650">相隔 64 点，周期 4 s</text>
+<rect x="182" y="420" width="275" height="54" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="319.5" y="453.3" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="650">3 s　强度 50，频率 --</text>
+<rect x="495" y="420" width="275" height="54" rx="10" fill="#eaf2ff" stroke="#1e58af" stroke-width="1.7"/>
+<text x="632.5" y="453.3" font-size="18" text-anchor="middle" fill="#1e58af" font-weight="650">6 s　仅有一次上穿</text>
+<rect x="808" y="420" width="275" height="54" rx="10" fill="#e4f6f2" stroke="#00776e" stroke-width="1.7"/>
+<text x="945.5" y="453.3" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">9 s　更新为 15 次/分</text>
+<path d="M26 502 L1094 502" fill="none" stroke="#b4c8d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="548" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">脉搏 40 Hz</text>
+<path d="M184 628 H376 V563 H568 V628 H760 V563 H952 V628 H1066" fill="none" stroke="#142c44" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="376" cy="563" r="5" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<circle cx="760" cy="563" r="5" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<path d="M376 540 L760 540" fill="none" stroke="#ba3e32" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760 540 l-11.0 -5.0 l-0.0 10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M376 540 l11.0 5.0 l-0.0 -10.0 Z" fill="#ba3e32" stroke="#ba3e32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="277" y="605" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">16 点低</text>
+<text x="472" y="596" font-size="16" text-anchor="middle" fill="#36536d" font-weight="500">16 点高</text>
+<text x="568" y="531" font-size="17" text-anchor="middle" fill="#ba3e32" font-weight="600">相隔 32 点，周期 0.8 s</text>
+<text x="922" y="546" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">60 × 40 ÷ 32 = 75 次/分</text>
+<text x="560.0" y="661" font-size="17" text-anchor="middle" fill="#36536d" font-weight="500">下降到下阈或更低，才允许下一次上穿。只在上阈及以上的首次有效采样点计时。</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="659" viewBox="0 0 1120 659" role="img" aria-labelledby="title desc">
+<title id="title">从段码的一位追到一根线</title><desc id="desc">示例管 SA56-11EWA，正面朝向读者，小数点在右下。164 的 QH 至 QA 分别驱动 a 至 dp，段线各自串电阻。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="657" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">05</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">从段码的一位追到一根线</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">两位各接一组，电阻不共用</text>
+<text x="142" y="123" font-size="20" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">74LS164</text>
+<text x="383" y="123" font-size="19" text-anchor="middle" fill="#36536d" font-weight="650">逐段串联 1.5 kΩ</text>
+<text x="603" y="123" font-size="19" text-anchor="middle" fill="#142c44" font-weight="650">管脚与段名</text>
+<text x="38" y="172" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b0</text>
+<text x="100" y="172" font-size="19" text-anchor="start" fill="#1e58af" font-weight="600" class="mono">QH (13)</text>
+<path d="M204 166 L337 166" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 166 L343 166 L348.64285714285717 173 L359.92857142857144 159 L371.2142857142857 173 L382.5 159 L393.7857142857143 173 L405.07142857142856 159 L416.3571428571429 173 L422 166 L428 166" fill="none" stroke="#1e58af" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 166 L538 166" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="172" font-size="20" text-anchor="start" fill="#1e58af" font-weight="650" class="mono">( 7) a</text>
+<text x="38" y="227" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b1</text>
+<text x="100" y="227" font-size="19" text-anchor="start" fill="#00776e" font-weight="600" class="mono">QG (12)</text>
+<path d="M204 221 L337 221" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 221 L343 221 L348.64285714285717 228 L359.92857142857144 214 L371.2142857142857 228 L382.5 214 L393.7857142857143 228 L405.07142857142856 214 L416.3571428571429 228 L422 221 L428 221" fill="none" stroke="#00776e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 221 L538 221" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="227" font-size="20" text-anchor="start" fill="#00776e" font-weight="650" class="mono">( 6) b</text>
+<text x="38" y="282" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b2</text>
+<text x="100" y="282" font-size="19" text-anchor="start" fill="#1e58af" font-weight="600" class="mono">QF (11)</text>
+<path d="M204 276 L337 276" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 276 L343 276 L348.64285714285717 283 L359.92857142857144 269 L371.2142857142857 283 L382.5 269 L393.7857142857143 283 L405.07142857142856 269 L416.3571428571429 283 L422 276 L428 276" fill="none" stroke="#1e58af" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 276 L538 276" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="282" font-size="20" text-anchor="start" fill="#1e58af" font-weight="650" class="mono">( 4) c</text>
+<text x="38" y="337" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b3</text>
+<text x="100" y="337" font-size="19" text-anchor="start" fill="#00776e" font-weight="600" class="mono">QE (10)</text>
+<path d="M204 331 L337 331" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 331 L343 331 L348.64285714285717 338 L359.92857142857144 324 L371.2142857142857 338 L382.5 324 L393.7857142857143 338 L405.07142857142856 324 L416.3571428571429 338 L422 331 L428 331" fill="none" stroke="#00776e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 331 L538 331" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="337" font-size="20" text-anchor="start" fill="#00776e" font-weight="650" class="mono">( 2) d</text>
+<text x="38" y="392" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b4</text>
+<text x="100" y="392" font-size="19" text-anchor="start" fill="#1e58af" font-weight="600" class="mono">QD ( 6)</text>
+<path d="M204 386 L337 386" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 386 L343 386 L348.64285714285717 393 L359.92857142857144 379 L371.2142857142857 393 L382.5 379 L393.7857142857143 393 L405.07142857142856 379 L416.3571428571429 393 L422 386 L428 386" fill="none" stroke="#1e58af" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 386 L538 386" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="392" font-size="20" text-anchor="start" fill="#1e58af" font-weight="650" class="mono">( 1) e</text>
+<text x="38" y="447" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b5</text>
+<text x="100" y="447" font-size="19" text-anchor="start" fill="#00776e" font-weight="600" class="mono">QC ( 5)</text>
+<path d="M204 441 L337 441" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 441 L343 441 L348.64285714285717 448 L359.92857142857144 434 L371.2142857142857 448 L382.5 434 L393.7857142857143 448 L405.07142857142856 434 L416.3571428571429 448 L422 441 L428 441" fill="none" stroke="#00776e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 441 L538 441" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="447" font-size="20" text-anchor="start" fill="#00776e" font-weight="650" class="mono">( 9) f</text>
+<text x="38" y="502" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b6</text>
+<text x="100" y="502" font-size="19" text-anchor="start" fill="#1e58af" font-weight="600" class="mono">QB ( 4)</text>
+<path d="M204 496 L337 496" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 496 L343 496 L348.64285714285717 503 L359.92857142857144 489 L371.2142857142857 503 L382.5 489 L393.7857142857143 503 L405.07142857142856 489 L416.3571428571429 503 L422 496 L428 496" fill="none" stroke="#1e58af" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 496 L538 496" fill="none" stroke="#1e58af" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="502" font-size="20" text-anchor="start" fill="#1e58af" font-weight="650" class="mono">(10) g</text>
+<text x="38" y="557" font-size="17" text-anchor="start" fill="#536a80" font-weight="550" class="mono">b7</text>
+<text x="100" y="557" font-size="19" text-anchor="start" fill="#00776e" font-weight="600" class="mono">QA ( 3)</text>
+<path d="M204 551 L337 551" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 551 L343 551 L348.64285714285717 558 L359.92857142857144 544 L371.2142857142857 558 L382.5 544 L393.7857142857143 558 L405.07142857142856 544 L416.3571428571429 558 L422 551 L428 551" fill="none" stroke="#00776e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428 551 L538 551" fill="none" stroke="#00776e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="563" y="557" font-size="20" text-anchor="start" fill="#00776e" font-weight="650" class="mono">( 5) dp</text>
+<path d="M694 101 L694 582" fill="none" stroke="#b4c8d9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="897" y="133" font-size="19" text-anchor="middle" fill="#142c44" font-weight="650">SA56-11EWA 示例</text>
+<rect x="758" y="200" width="274" height="282" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.6"/>
+<text x="786" y="186" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">10</text>
+<path d="M786 200 L786 194" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="786" y="510" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">1</text>
+<path d="M786 482 L786 488" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="186" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">9</text>
+<path d="M840 200 L840 194" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="510" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">2</text>
+<path d="M840 482 L840 488" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="894" y="186" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">8</text>
+<path d="M894 200 L894 194" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="894" y="510" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="650" class="mono">3</text>
+<path d="M894 482 L894 488" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="948" y="186" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">7</text>
+<path d="M948 200 L948 194" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="948" y="510" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">4</text>
+<path d="M948 482 L948 488" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1002" y="186" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">6</text>
+<path d="M1002 200 L1002 194" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1002" y="510" font-size="18" text-anchor="middle" fill="#36536d" font-weight="650" class="mono">5</text>
+<path d="M1002 482 L1002 488" fill="none" stroke="#36536d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M855.8 260.0 L914.6 260.0" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M924.4 269.8 L924.4 328.6" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M924.4 348.2 L924.4 407.0" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M914.6 416.8 L855.8 416.8" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M846.0 407.0 L846.0 348.2" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M846.0 328.6 L846.0 269.8" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M855.8 338.4 L914.6 338.4" fill="none" stroke="#ba3e32" stroke-width="9.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="944.0" cy="411.9" r="6.37" fill="#ba3e32" stroke="#ba3e32" stroke-width="1"/>
+<text x="885.2" y="240.4" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">a</text>
+<text x="950.86" y="306.06" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">b</text>
+<text x="950.86" y="380.53999999999996" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">c</text>
+<text x="885.2" y="452.08" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">d</text>
+<text x="819.54" y="380.53999999999996" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">e</text>
+<text x="819.54" y="306.06" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">f</text>
+<text x="885.2" y="325.65999999999997" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">g</text>
+<text x="967.52" y="425.62" font-size="17" text-anchor="middle" fill="#142c44" font-weight="650" class="mono">dp</text>
+<text x="895" y="553" font-size="18" text-anchor="middle" fill="#ba3e32" font-weight="600">3、8 共阳极，都接 +5 V</text>
+<path d="M25 589 L1095 589" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="631" font-size="19" text-anchor="middle" fill="#142c44" font-weight="500">测试 a 段时只把 b0 清零，发送 FEH。依次测试八段，再写入数字段码表。</text>
+</svg>

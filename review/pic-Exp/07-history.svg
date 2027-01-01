@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="604" viewBox="0 0 1120 604" role="img" aria-labelledby="title desc">
+<title id="title">256 条历史记录如何循环覆盖</title><desc id="desc">在固定的 0100H 到 01FFH 页内插入第 257 条时覆盖第 1 条，最旧记录顺移至 0101H，最新记录与回看指针同时更新为 0100H。</desc>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif} .mono{font-family:"Menlo","Consolas","DejaVu Sans Mono",monospace}</style>
+<rect x="1" y="1" width="1118" height="602" rx="16" fill="#ffffff" stroke="#b4c8d9" stroke-width="1.6"/>
+<rect x="25" y="22" width="54" height="38" rx="7" fill="#142c44" stroke="#142c44" stroke-width="0"/>
+<text x="52" y="48" font-size="21" text-anchor="middle" fill="#ffffff" font-weight="700" class="mono">07</text>
+<text x="96" y="50" font-size="27" text-anchor="start" fill="#142c44" font-weight="700">256 条历史记录如何循环覆盖</text>
+<path d="M25 78 L1095 78" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1088" y="49" font-size="18" text-anchor="end" fill="#536a80" font-weight="600">每个格子表示一个字节</text>
+<text x="32" y="178" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">刚写满</text>
+<text x="32" y="208" font-size="16" text-anchor="start" fill="#536a80" font-weight="500">共 256 次写入</text>
+<text x="242" y="131" font-size="18" text-anchor="middle" fill="#536a80" font-weight="600" class="mono">0100H</text>
+<rect x="188" y="156" width="108" height="55" rx="7" fill="#fff4df" stroke="#925009" stroke-width="1.8"/>
+<text x="242" y="190" font-size="17" text-anchor="middle" fill="#925009" font-weight="650">第 1 条</text>
+<text x="242" y="236" font-size="18" text-anchor="middle" fill="#925009" font-weight="650">最旧</text>
+<text x="399" y="131" font-size="18" text-anchor="middle" fill="#536a80" font-weight="600" class="mono">0101H</text>
+<rect x="345" y="156" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="399" y="190" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 2 条</text>
+<text x="556" y="131" font-size="18" text-anchor="middle" fill="#536a80" font-weight="600" class="mono">0102H</text>
+<rect x="502" y="156" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="556" y="190" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 3 条</text>
+<text x="713" y="131" font-size="18" text-anchor="middle" fill="#536a80" font-weight="600" class="mono">…</text>
+<text x="713" y="192" font-size="26" text-anchor="middle" fill="#536a80" font-weight="500">···</text>
+<text x="870" y="131" font-size="18" text-anchor="middle" fill="#536a80" font-weight="600" class="mono">01FEH</text>
+<rect x="816" y="156" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="870" y="190" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 255 条</text>
+<text x="1027" y="131" font-size="18" text-anchor="middle" fill="#536a80" font-weight="600" class="mono">01FFH</text>
+<rect x="973" y="156" width="108" height="55" rx="7" fill="#e4f6f2" stroke="#00776e" stroke-width="1.8"/>
+<text x="1027" y="190" font-size="17" text-anchor="middle" fill="#00776e" font-weight="650">第 256 条</text>
+<text x="1027" y="236" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">最新</text>
+<text x="32" y="307" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">多写 1 条</text>
+<text x="32" y="337" font-size="16" text-anchor="start" fill="#536a80" font-weight="500">共 257 次写入</text>
+<rect x="188" y="285" width="108" height="55" rx="7" fill="#e4f6f2" stroke="#00776e" stroke-width="1.8"/>
+<text x="242" y="319" font-size="17" text-anchor="middle" fill="#00776e" font-weight="650">第 257 条</text>
+<text x="242" y="365" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">最新</text>
+<rect x="345" y="285" width="108" height="55" rx="7" fill="#fff4df" stroke="#925009" stroke-width="1.8"/>
+<text x="399" y="319" font-size="17" text-anchor="middle" fill="#925009" font-weight="650">第 2 条</text>
+<text x="399" y="365" font-size="18" text-anchor="middle" fill="#925009" font-weight="650">最旧</text>
+<rect x="502" y="285" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="556" y="319" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 3 条</text>
+<text x="713" y="321" font-size="26" text-anchor="middle" fill="#536a80" font-weight="500">···</text>
+<rect x="816" y="285" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="870" y="319" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 255 条</text>
+<rect x="973" y="285" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="1027" y="319" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 256 条</text>
+<text x="32" y="436" font-size="20" text-anchor="start" fill="#142c44" font-weight="650">再写 1 条</text>
+<text x="32" y="466" font-size="16" text-anchor="start" fill="#536a80" font-weight="500">共 258 次写入</text>
+<rect x="188" y="414" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="242" y="448" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 257 条</text>
+<rect x="345" y="414" width="108" height="55" rx="7" fill="#e4f6f2" stroke="#00776e" stroke-width="1.8"/>
+<text x="399" y="448" font-size="17" text-anchor="middle" fill="#00776e" font-weight="650">第 258 条</text>
+<text x="399" y="494" font-size="18" text-anchor="middle" fill="#00776e" font-weight="650">最新</text>
+<rect x="502" y="414" width="108" height="55" rx="7" fill="#fff4df" stroke="#925009" stroke-width="1.8"/>
+<text x="556" y="448" font-size="17" text-anchor="middle" fill="#925009" font-weight="650">第 3 条</text>
+<text x="556" y="494" font-size="18" text-anchor="middle" fill="#925009" font-weight="650">最旧</text>
+<text x="713" y="450" font-size="26" text-anchor="middle" fill="#536a80" font-weight="500">···</text>
+<rect x="816" y="414" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="870" y="448" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 255 条</text>
+<rect x="973" y="414" width="108" height="55" rx="7" fill="#f3f7fb" stroke="#36536d" stroke-width="1.8"/>
+<text x="1027" y="448" font-size="17" text-anchor="middle" fill="#36536d" font-weight="650">第 256 条</text>
+<path d="M25 523 L1095 523" fill="none" stroke="#b4c8d9" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="562" font-size="19" text-anchor="middle" fill="#142c44" font-weight="500">第 258 条写完，从最新往前读，低字节依次为 01H → 00H → FFH → FEH → … → 02H。</text>
+</svg>
